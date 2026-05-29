@@ -16,6 +16,7 @@
 # next.js
 /.next/
 /out/
+/dist/
 
 # production
 /build
@@ -23,6 +24,11 @@
 # misc
 .DS_Store
 *.pem
+
+# sqlite
+*.db
+*.db-shm
+*.db-wal
 
 # debug
 npm-debug.log*
